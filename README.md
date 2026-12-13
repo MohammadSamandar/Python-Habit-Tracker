@@ -91,7 +91,7 @@ python --version
   * [ ] **Edit Habit:** Allow users to edit the title of an existing habit.
   * [ ] **Advanced Statistics:** Track metrics like overall completion rate and longest streak.
 
-See the [open issues](https://www.google.com/search?q=https://github.com/your-username/python-habit-tracker/issues) for a full list of proposed features (and known issues).
+See the [open issues](https://github.com/MohammadSamandar/Python-Habit-Tracker/issues) for a full list of proposed features (and known issues).
 
 -----
 
